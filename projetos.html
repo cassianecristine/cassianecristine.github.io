@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Projetos | Cassiane Cristine</title>
+
+  <meta name="description" content="Portfólio de Cassiane Cristine, estudante de Engenharia de Software em transição para a área de tecnologia.">
+  <meta name="keywords" content="portfólio, engenharia de software, desenvolvedora, front-end, programação">
+  <meta name="author" content="Cassiane Cristine">
+
+ <link rel="stylesheet" href="css/style.css">
+<script src="js/script.js"></script>
+
+  <style>
+    .card {
+      background: rgba(0,0,0,0.75);
+      border: 1px solid purple;
+      padding: 20px;
+      border-radius: 15px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 20px rgba(255, 105, 180, 0.2);
+    }
+
+    h1, h2, h3 {
+      color: hotpink;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      color: white;
+    }
+
+    table, th, td {
+      border: 1px solid purple;
+    }
+
+    th {
+      background: rgba(128, 0, 128, 0.6);
+      padding: 10px;
+    }
+
+    td {
+      padding: 10px;
+    }
+
+    a {
+      color: hotpink;
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: violet;
+    }
+
+    ul, ol {
+      padding-left: 20px;
+    }
+
+    #btnTopo {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: none;
+  padding: 10px 15px;
+  background: hotpink;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+#btnTopo:hover {
+  background: violet;
+}
+
+body {
+  opacity: 1;
+  transition: opacity 0.5s ease;
+}
+
+body.fade-out {
+  opacity: 0;
+}
+  </style>
+</head>
+
+<body class="fade-out">
+
+<canvas id="matrix"></canvas>
+
+<header class="hero">
+  <img src="img/fotoperfil-cassi.png" class="foto-grande" alt="Foto de perfil da desenvolvedora Cassiane Cristine">
+  <div>
+    <h1>Meus Projetos</h1>
+    <p>Portfólio de estágio em Engenharia de Software</p>
+  </div>
+</header>
+
+<nav class="menu">
+  <a class="btn" href="index.html">Home</a>
+  <a class="btn" href="sobre.html">Sobre</a>
+  <a class="btn" href="projetos.html">Projetos</a>
+  <a class="btn" href="contato.html">Contato</a>
+</nav>
+
+<div class="container">
+
+  <div class="card">
+    <h2>🚀 Projeto: Jornada até o Estágio</h2>
+    <p>
+      Documentação da minha evolução como estudante de Engenharia de Software,
+      com foco em conseguir meu primeiro estágio na área de tecnologia.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>📌 O que registro</h2>
+    <ul>
+      <li>Estudos de programação</li>
+      <li>Projetos práticos</li>
+      <li>Aprendizado diário</li>
+      <li>Evolução profissional</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>🎯 Objetivo</h2>
+    <p>
+      Conquistar meu primeiro estágio em tecnologia e construir uma base sólida em desenvolvimento de software.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>🛠 Tecnologias</h2>
+
+    <h3>Estudando</h3>
+    <ul>
+      <li>HTML, CSS, JavaScript</li>
+      <li>Git e GitHub</li>
+      <li>Java</li>
+      <li>POO</li>
+    </ul>
+
+    <h3>Próximos passos</h3>
+    <ul>
+      <li>APIs REST</li>
+      <li>SQL</li>
+      <li>Spring Boot</li>
+      <li>React</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>📈 Progresso</h2>
+
+    <ul>
+      <li>✔ Site portfólio criado</li>
+      <li>✔ Estrutura HTML/CSS</li>
+      <li>⏳ Estudando Java</li>
+      <li>🔜 Primeiro projeto completo</li>
+      <li>🎯 Meta: estágio em TI</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>💻 Projetos</h2>
+
+    <table>
+      <tr>
+        <th>Projeto</th>
+        <th>Tecnologias</th>
+        <th>Status</th>
+      </tr>
+
+      <tr>
+        <td>Portfólio pessoal</td>
+        <td>HTML / CSS / JS</td>
+        <td>Concluído</td>
+      </tr>
+
+      <tr>
+        <td>Calculadora Java</td>
+        <td>Java</td>
+        <td>Em andamento</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>🚀 Roadmap até o estágio</h2>
+
+    <ol>
+      <li>Git e GitHub</li>
+      <li>Java + POO</li>
+      <li>Estrutura de dados</li>
+      <li>APIs</li>
+      <li>Projetos completos</li>
+      <li>Portfólio forte</li>
+      <li>Conseguir estágio</li>
+    </ol>
+  </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+<button id="btnTopo" onclick="voltarTopo()">↑ Topo</button>
+
+</body>
+</html>
