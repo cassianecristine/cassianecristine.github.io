@@ -139,7 +139,7 @@
 
     </div>
 
-    <form onsubmit="return validar()">
+    <form id="formContato">
       <input type="text" id="nome" placeholder="Seu nome"><br><br>
       <input type="email" id="email" placeholder="Seu email"><br><br>
       <textarea id="mensagem" placeholder="Sua mensagem"></textarea><br><br>
@@ -159,7 +159,7 @@
 
 <button id="btnTopo" onclick="voltarTopo()">↑ Topo</button>
 
-<script> src="js/script.js"
+<script> 
   // BOTÃO TOPO
   window.addEventListener("scroll", () => {
     const btn = document.getElementById("btnTopo");
@@ -194,6 +194,6 @@
     }
   });
 </script>
-
+<script src="js/script.js"></script>
 </body>
 </html>

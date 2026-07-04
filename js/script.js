@@ -60,30 +60,32 @@ if (canvas) {
 // VALIDAÇÃO
 // =======================
 
-function validar() {
-  const nome = document.getElementById("nome");
-  const email = document.getElementById("email");
-  const mensagem = document.getElementById("mensagem");
+document.addEventListener("DOMContentLoaded", () => {
+  const form = document.getElementById("formContato");
 
-  if (!nome || !email || !mensagem) return true;
+  if (!form) return;
 
-  if (
-    nome.value.trim() === "" ||
-    email.value.trim() === "" ||
-    mensagem.value.trim() === ""
-  ) {
-    alert("Preencha todos os campos!");
-    return false;
-  }
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
 
-  if (!email.value.includes("@") || !email.value.includes(".")) {
-    alert("Digite um email válido!");
-    return false;
-  }
+    const nome = document.getElementById("nome").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const mensagem = document.getElementById("mensagem").value.trim();
 
-  alert("Mensagem enviada com sucesso!");
-  return true;
-}
+    if (nome === "" || email === "" || mensagem === "") {
+      alert("Preencha todos os campos!");
+      return;
+    }
+
+    if (!email.includes("@") || !email.includes(".")) {
+      alert("Digite um email válido!");
+      return;
+    }
+
+    alert("Mensagem enviada com sucesso!");
+    form.reset();
+  });
+});
 
 // =======================
 // BOTÃO TOPO
